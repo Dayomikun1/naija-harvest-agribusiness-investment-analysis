@@ -1,0 +1,27 @@
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.bak
+*.log
+~$*
+# Python/Node temporary content
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+# Secrets and auth
+*.pem
+*.key
+*.pfx
+credentials.json
+# Presentation temp/intermediate files
+09_Presentation/*.png
+09_Presentation/*.jpg
+# Keep final source CSVs, Excel models, PPTX and PDF for portfolio review

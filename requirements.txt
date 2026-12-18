@@ -1,0 +1,2 @@
+# Windows-only native Excel automation; calculation scripts otherwise use the standard library.
+pywin32; sys_platform == "win32"

@@ -1,0 +1,59 @@
+Input,Period,Value,Unit,Source,Status,Rationale,Confidence,Owner,Scenario,Effect,Review,2026,2027,2028,2029,2030
+Cash,Opening 2026,5000000,NGN,Design v1 - seek Bank reconciliation,Hypothetical,Small round liquidity cushion above the test floor,Low,Finance,Shared,Sets starting cash,Draft,,,,,
+AR0,Opening 2026,30,days,Design v1 - seek Customer ageing,Hypothetical,One billing cycle outstanding,Low,Finance,Shared,Sets opening receivables,Draft,,,,,
+Stock0,Opening 2026,45,days,Design v1 - seek Stock valuation,Hypothetical,Six weeks of buffer stock,Low,Finance,Shared,Sets opening inventory,Draft,,,,,
+AP0,Opening 2026,30,days,Design v1 - seek Supplier ageing,Hypothetical,One monthly supplier cycle,Low,Finance,Shared,Sets opening trade credit,Draft,,,,,
+PPE,Opening 2026,25000000,NGN,Design v1 - seek Asset register,Hypothetical,Round equipment pool about one quarter of annual sales,Low,Finance,Shared,Sets net plant and depreciation base,Draft,,,,,
+Debt,Opening 2026,10000000,NGN,Design v1 - seek Loan ledger,Hypothetical,Moderate leverage test equal to two cash cushions,Low,Finance,Shared,Sets opening principal and interest exposure,Draft,,,,,
+OtherOpening,Opening 2026,0,NGN,Design v1 - seek Trial balance,Hypothetical,Exclude all other assets and liabilities individually to isolate trade and plant balances,Low,Finance,Shared,Omits accruals tax balances provisions and other claims,Draft,,,,,
+RemainingLife,Opening 2026,5,years,Design v1 - seek Asset review,Hypothetical,Run existing plant down over forecast horizon,Low,Finance,Shared,Sets annual depreciation,Draft,,,,,
+Volume,2026-2030,,%,Design v1 - seek Order book,Hypothetical,Attrition versus gradual or rapid repeat demand recovery then normalisation,Low,Commercial,Downside,Scales sales and COGS,Draft,-8,-4,0,2,2
+Volume,2026-2030,,%,Design v1 - seek Order book,Hypothetical,Attrition versus gradual or rapid repeat demand recovery then normalisation,Low,Commercial,Base,Scales sales and COGS,Draft,4,6,7,6,5
+Volume,2026-2030,,%,Design v1 - seek Order book,Hypothetical,Attrition versus gradual or rapid repeat demand recovery then normalisation,Low,Commercial,Upside,Scales sales and COGS,Draft,10,12,12,9,7
+Price,2026-2030,,%,Design v1 - seek Customer contracts,Hypothetical,Discount pressure versus stronger pass-through as inflation moderates,Low,Commercial,Downside,Raises net revenue per unit,Draft,6,6,5,5,4
+Price,2026-2030,,%,Design v1 - seek Customer contracts,Hypothetical,Discount pressure versus stronger pass-through as inflation moderates,Low,Commercial,Base,Raises net revenue per unit,Draft,10,9,8,7,6
+Price,2026-2030,,%,Design v1 - seek Customer contracts,Hypothetical,Discount pressure versus stronger pass-through as inflation moderates,Low,Commercial,Upside,Raises net revenue per unit,Draft,12,11,10,8,7
+Inflation,2026-2030,,%,Design v1 - seek Local supplier quotes,Hypothetical,Persistent versus easing domestic price stress,Low,Operations,Downside,Raises domestic unit cost,Draft,22,20,18,16,14
+Inflation,2026-2030,,%,Design v1 - seek Local supplier quotes,Hypothetical,Persistent versus easing domestic price stress,Low,Operations,Base,Raises domestic unit cost,Draft,15,13,11,9,8
+Inflation,2026-2030,,%,Design v1 - seek Local supplier quotes,Hypothetical,Persistent versus easing domestic price stress,Low,Operations,Upside,Raises domestic unit cost,Draft,11,9,8,7,6
+FX,2026-2030,,%,Design v1 - seek Currency scenarios,Hypothetical,Sharp versus mild annual naira weakening with easing pressure,Low,Finance,Downside,Raises imported cost in NGN,Draft,30,25,22,18,15
+FX,2026-2030,,%,Design v1 - seek Currency scenarios,Hypothetical,Sharp versus mild annual naira weakening with easing pressure,Low,Finance,Base,Raises imported cost in NGN,Draft,15,12,10,9,8
+FX,2026-2030,,%,Design v1 - seek Currency scenarios,Hypothetical,Sharp versus mild annual naira weakening with easing pressure,Low,Finance,Upside,Raises imported cost in NGN,Draft,8,6,5,5,4
+ImportShare,2026-2030,,%,Design v1 - seek Bills of materials,Hypothetical,Minority exposure to imported inputs held common for comparison,Low,Operations,Shared,Weights FX versus domestic cost,Draft,25,25,25,25,25
+USDInflation,2026-2030,,%,Design v1 - seek Vendor terms,Hypothetical,Hold foreign prices flat to isolate currency movement,Low,Operations,Shared,No separate foreign price uplift,Draft,0,0,0,0,0
+Efficiency,2026-2030,,%,Design v1 - seek Yield records,Hypothetical,Waste savings peak during process changes then taper or fail,Low,Operations,Downside,Reduces escalated unit cost,Draft,0,0,0,0,0
+Efficiency,2026-2030,,%,Design v1 - seek Yield records,Hypothetical,Waste savings peak during process changes then taper or fail,Low,Operations,Base,Reduces escalated unit cost,Draft,2,3,3,2,1
+Efficiency,2026-2030,,%,Design v1 - seek Yield records,Hypothetical,Waste savings peak during process changes then taper or fail,Low,Operations,Upside,Reduces escalated unit cost,Draft,4,5,4,3,2
+FixedGrowth,2026-2030,,%,Design v1 - seek Payroll and rent budget,Hypothetical,Cost creep versus two years of restructuring then nominal increases,Low,Finance,Downside,Compounds fixed expense,Draft,10,10,9,8,7
+FixedGrowth,2026-2030,,%,Design v1 - seek Payroll and rent budget,Hypothetical,Cost creep versus two years of restructuring then nominal increases,Low,Finance,Base,Compounds fixed expense,Draft,-8,-4,3,5,5
+FixedGrowth,2026-2030,,%,Design v1 - seek Payroll and rent budget,Hypothetical,Cost creep versus two years of restructuring then nominal increases,Low,Finance,Upside,Compounds fixed expense,Draft,-15,-8,0,4,4
+VariableRatio,2026-2030,,%,Design v1 - seek Distribution budget,Hypothetical,Stress around 2025 share near 26% versus route consolidation with diminishing gains,Low,Finance,Downside,Sets variable expense per naira sold,Draft,27,28,28,28,28
+VariableRatio,2026-2030,,%,Design v1 - seek Distribution budget,Hypothetical,Stress around 2025 share near 26% versus route consolidation with diminishing gains,Low,Finance,Base,Sets variable expense per naira sold,Draft,24,22,20,19,19
+VariableRatio,2026-2030,,%,Design v1 - seek Distribution budget,Hypothetical,Stress around 2025 share near 26% versus route consolidation with diminishing gains,Low,Finance,Upside,Sets variable expense per naira sold,Draft,22,19,17,16,16
+Implementation,2026-2030,,NGN,Design v1 - seek Implementation plan,Hypothetical,Phase F style front-loaded change budgets scale with savings ambition,Low,Finance,Downside,Reduces operating profit and cash,Draft,1000000,500000,0,0,0
+Implementation,2026-2030,,NGN,Design v1 - seek Implementation plan,Hypothetical,Phase F style front-loaded change budgets scale with savings ambition,Low,Finance,Base,Reduces operating profit and cash,Draft,2000000,1000000,500000,0,0
+Implementation,2026-2030,,NGN,Design v1 - seek Implementation plan,Hypothetical,Phase F style front-loaded change budgets scale with savings ambition,Low,Finance,Upside,Reduces operating profit and cash,Draft,3000000,1500000,500000,0,0
+DSO,2026-2030,,days,Design v1 - seek Customer terms,Hypothetical,Late payment versus tighter collections over time,Low,Commercial,Downside,Longer cycles tie up cash,Draft,45,50,55,55,55
+DSO,2026-2030,,days,Design v1 - seek Customer terms,Hypothetical,Late payment versus tighter collections over time,Low,Commercial,Base,Longer cycles tie up cash,Draft,30,30,28,28,28
+DSO,2026-2030,,days,Design v1 - seek Customer terms,Hypothetical,Late payment versus tighter collections over time,Low,Commercial,Upside,Longer cycles tie up cash,Draft,28,25,22,21,21
+DIO,2026-2030,,days,Design v1 - seek Stock plan,Hypothetical,Slow sell-through versus lean replenishment,Low,Operations,Downside,Longer holding absorbs cash,Draft,60,65,70,70,70
+DIO,2026-2030,,days,Design v1 - seek Stock plan,Hypothetical,Slow sell-through versus lean replenishment,Low,Operations,Base,Longer holding absorbs cash,Draft,45,42,40,40,40
+DIO,2026-2030,,days,Design v1 - seek Stock plan,Hypothetical,Slow sell-through versus lean replenishment,Low,Operations,Upside,Longer holding absorbs cash,Draft,40,35,32,30,30
+DPO,2026-2030,,days,Design v1 - seek Supplier terms,Hypothetical,Credit tightening versus improved bargaining power,Low,Operations,Downside,Longer terms release cash,Draft,20,18,15,15,15
+DPO,2026-2030,,days,Design v1 - seek Supplier terms,Hypothetical,Credit tightening versus improved bargaining power,Low,Operations,Base,Longer terms release cash,Draft,30,30,32,32,32
+DPO,2026-2030,,days,Design v1 - seek Supplier terms,Hypothetical,Credit tightening versus improved bargaining power,Low,Operations,Upside,Longer terms release cash,Draft,32,35,38,40,40
+Maintenance,2026-2030,,NGN,Design v1 - seek Equipment quotes,Hypothetical,Flat nominal replacement allowance at one tenth of initial plant with erosion risk,Low,Operations,Shared,Investing outflow and new asset vintage,Draft,2500000,2500000,2500000,2500000,2500000
+Expansion,2026-2030,,NGN,Design v1 - seek Capacity study,Hypothetical,Isolate stabilisation before testing capacity additions,Low,Operations,Shared,No expansion spend or assumed new capacity,Draft,0,0,0,0,0
+Life,2026-2030,,years,Design v1 - seek Equipment specifications,Hypothetical,Use a common medium replacement cycle,Low,Operations,Shared,Spreads new asset cost,Draft,5,5,5,5,5
+ResidualValue,2026-2030,,%,Design v1 - seek Disposal estimates,Hypothetical,Assume no salvage or disposals during horizon,Low,Operations,Shared,Full cost depreciable and no proceeds,Draft,0,0,0,0,0
+Tax,2026-2030,,%,Design v1 - seek Tax review,Hypothetical,Round quarter-profit sensitivity only,Low,Finance,Shared,Reduces positive earnings and cash,Draft,25,25,25,25,25
+LossRelief,2026-2030,,NGN,Design v1 - seek Tax loss schedules,Hypothetical,Exclude opening and future offsets pending evidence,Low,Finance,Shared,No loss shield or deferred tax,Draft,0,0,0,0,0
+Floor,2026-2030,,NGN,Design v1 - seek Treasury policy,Hypothetical,Roughly one month of 2025 fixed costs rounded down,Low,Finance,Shared,Triggers liquidity warning,Draft,4000000,4000000,4000000,4000000,4000000
+Draw,2026-2030,,NGN,Design v1 - seek Facility letters,Hypothetical,No evidenced incremental credit,Low,Finance,Shared,No new borrowing inflow,Draft,0,0,0,0,0
+Principal,2026-2030,,NGN,Design v1 - seek Amortisation terms,Hypothetical,Equal annual instalments retire assumed debt in five years,Low,Finance,Shared,Reduces debt and financing cash,Draft,2000000,2000000,2000000,2000000,2000000
+Rate,2026-2030,,%,Design v1 - seek Lender quotes,Hypothetical,Wide constant annual borrowing stress bands without market calibration,Low,Finance,Downside,Sets cash interest and pretax drag,Draft,30,30,30,30,30
+Rate,2026-2030,,%,Design v1 - seek Lender quotes,Hypothetical,Wide constant annual borrowing stress bands without market calibration,Low,Finance,Base,Sets cash interest and pretax drag,Draft,22,22,22,22,22
+Rate,2026-2030,,%,Design v1 - seek Lender quotes,Hypothetical,Wide constant annual borrowing stress bands without market calibration,Low,Finance,Upside,Sets cash interest and pretax drag,Draft,16,16,16,16,16
+Injection,2026-2030,,NGN,Design v1 - seek Subscription terms,Hypothetical,No committed sponsor capital assumed,Low,Finance,Shared,No equity inflow,Draft,0,0,0,0,0
+Distribution,2026-2030,,NGN,Design v1 - seek Board policy,Hypothetical,Retain resources through turnaround,Low,Finance,Shared,No owner outflow,Draft,0,0,0,0,0
+OtherFlows,2026-2030,,NGN,Design v1 - seek Ledger review,Hypothetical,Exclude ancillary income and unmodelled transactions individually for minimal scope,Low,Finance,Shared,No other earnings or cash movements,Draft,0,0,0,0,0
